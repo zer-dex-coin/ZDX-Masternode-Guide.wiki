@@ -1,5 +1,3 @@
-**ZDX Masternode Setup Instructions:**
-
 **Local Desktop wallet setup:**
 
 1. Open your wallet and create a new wallet address. Label it something like “MN1”
