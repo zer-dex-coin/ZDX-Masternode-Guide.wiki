@@ -127,3 +127,9 @@ Once your collateral transaction of 10,000 coins has reached 16 confirmations, g
 and press the start button. It should show that your Masternode was successful.
 
 If you encounter any issues, don’t hesitate to ask for support.
+
+
+**Donations:** If you find that this guide has helped you and you want to appreciate it, please donate it to below information.
+    
+    BTC: 34Gvpbwd1Wtdta5h4Ubk7k8eNCYTqn5xHJ
+
