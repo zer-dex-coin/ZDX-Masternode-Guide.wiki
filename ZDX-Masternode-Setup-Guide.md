@@ -52,7 +52,7 @@ Add to fstab file by using arrow down and pasting the following on the file afte
                sudo apt-get install build-essential libtool autotools-dev autoconf pkg-config libssl-dev libevent-dev automake
                sudo apt-get install automake pkg-config bsdmainutils libgmp3-dev -y
                sudo apt-get install git
-               sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev program-options-dev libboost- test-dev libboost-thread-dev -y
+               sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev program-options-dev libboost-test-dev libboost-thread-dev -y
                sudo apt-get install libboost-all-dev
                sudo apt-get install software-properties-common -y
                sudo add-apt-repository ppa:bitcoin/bitcoin
