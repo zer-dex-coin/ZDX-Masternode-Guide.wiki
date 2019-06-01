@@ -100,16 +100,16 @@ To be able to run your wallet, you have to create a configuration file. Let’s 
     masternode=1
     masternodeprivkey= From Local Desktop wallet setup item # 4
     masternodeaddr=From your VPS Public IP:19849
-    addnode=80.211.215.180:19849
     addnode=80.211.215.180
-    addnode=140.82.32.173:19849
     addnode=140.82.32.173
-    addnode=138.197.194.159:19849
     addnode=138.197.194.159
-    addnode=83.221.202.212:19849
     addnode=83.221.202.212
-    addnode=173.249.42.253:19849
     addnode=173.249.42.253
+    addnode=130.255.58.37
+    addnode=95.216.226.79
+    addnode=3.82.167.64
+    addnode=45.77.131.227
+    addnode=167.86.110.168
 
 (Save and Exit) CTRL+X, Y to save, ENTER to keep the file name
 
