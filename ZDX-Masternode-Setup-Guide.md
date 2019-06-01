@@ -64,6 +64,7 @@ Add to fstab file by using arrow down and pasting the following on the file afte
 
      mkdir ~/.ZDXCore/
      wget https://github.com/zer-dex-coin/zerdex-core/releases/download/1.0.0.0/ZDXCore.ubuntu16.04.zip
+     apt install unzip
      unzip ZDXCore.ubuntu16.04.zip
      rm -rf ZDXCore.ubuntu16.04.zip
      git clone https://github.com/zer-dex-coin/zerdex-core.git
