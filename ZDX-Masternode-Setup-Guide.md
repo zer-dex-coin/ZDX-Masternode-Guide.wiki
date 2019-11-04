@@ -63,7 +63,7 @@ Add to fstab file by using arrow down and pasting the following on the file afte
 **Step 4: Download and compiling wallet**
 
      mkdir ~/.ZDXCore/
-     wget https://github.com/zer-dex-coin/zerdex-core/releases/download/1.0.0.2/ZDXCore.ubuntu16.04.zip
+     wget https://github.com/zer-dex-coin/zerdex-core/releases/download/1.1.0.0/ZDXCore.ubuntu16.04.zip
      apt install unzip
      unzip ZDXCore.ubuntu16.04.zip
      rm -rf ZDXCore.ubuntu16.04.zip
