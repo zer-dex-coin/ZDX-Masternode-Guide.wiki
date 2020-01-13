@@ -1,7 +1,7 @@
 **Local Desktop wallet setup:**
 
 1. Open your wallet and create a new wallet address. Label it something like “MN1”
-2. Send exactly 10,000 ZDX to your new wallet address
+2. Send exactly 25,000 ZDX to your new wallet address
 3. Click on “Tools” and then “Debug console”, go to console and type the following commands in console.
 4. First type “masternode genkey” (without the quotation marks). That will give you a string of random number and letters that you will need further on.
 5. Then type “masternode outputs” (without the quotation marks). That will give you one very long number and a short number at the end. You will need both later on.
