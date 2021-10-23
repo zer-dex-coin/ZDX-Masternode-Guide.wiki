@@ -106,7 +106,7 @@ You should see server starting, and let it sync for a while. To check the status
 
 **How and when to start the Masternode:**
 
-Once your collateral transaction of 10,000 coins has reached 16 confirmations, go to the Masternode tab  
+Once your collateral transaction of 25,000 coins has reached 16 confirmations, go to the Masternode tab  
 and press the start button. It should show that your Masternode was successful.
 
 If you encounter any issues, don’t hesitate to ask for support.
